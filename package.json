@@ -1,0 +1,15 @@
+{
+    "name": "garaje",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "start": "concurrently \"npm run server\" \"npm run client\"",
+      "server": "cd ProjectK-backend && npm start",
+      "client": "cd ProjectK && npm start"
+    },
+    "dependencies": {},
+    "devDependencies": {
+      "concurrently": "^8.0.0"
+    }
+  }
+  
